@@ -1,0 +1,272 @@
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+}
+
+.breadcrumb {
+    font-size: 0.875rem;
+    color: var(--color-medium-gray);
+    margin-bottom: 1.5rem;
+}
+
+.breadcrumb a {
+    color: var(--color-primary);
+    transition: color 0.2s;
+}
+
+.breadcrumb a:hover {
+    color: var(--color-primary-dark);
+}
+
+.header {
+    margin-bottom: 2rem;
+}
+
+.title {
+    font-size: 2.5rem;
+    font-weight: 900;
+    margin-bottom: 0.5rem;
+}
+
+.subtitle {
+    font-size: 1.1rem;
+    color: var(--color-medium-gray);
+    margin-bottom: 1rem;
+}
+
+.author {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.authorAvatar {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background-color: var(--color-light-gray);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 1rem;
+    color: var(--color-dark-charcoal);
+}
+
+.authorInfo h4 {
+    margin: 0;
+    font-size: 1rem;
+}
+
+.authorInfo p {
+    margin: 0;
+    font-size: 0.875rem;
+    color: var(--color-medium-gray);
+}
+
+.badges {
+    display: flex;
+    gap: 0.75rem;
+    margin-bottom: 2rem;
+}
+
+.mainContent {
+    display: grid;
+    grid-template-columns: 1fr 380px;
+    gap: 3rem;
+    margin-bottom: 3rem;
+}
+
+.leftColumn {
+    min-width: 0;
+}
+
+.gallery {
+    margin-bottom: 2rem;
+}
+
+.mainImage {
+    width: 100%;
+    height: 450px;
+    background-color: var(--color-light-gray);
+    border-radius: 8px;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    color: var(--color-medium-gray);
+    font-weight: 700;
+}
+
+.thumbnails {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+}
+
+.thumbnail {
+    height: 100px;
+    background-color: var(--color-light-gray);
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.2s;
+    border: 2px solid transparent;
+}
+
+.thumbnail:hover {
+    border-color: var(--color-primary);
+}
+
+.tabs {
+    border-bottom: 2px solid var(--color-light-gray);
+    margin-bottom: 2rem;
+}
+
+.tabList {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.tab {
+    padding: 1rem 0;
+    font-weight: 600;
+    color: var(--color-medium-gray);
+    cursor: pointer;
+    border-bottom: 3px solid transparent;
+    margin-bottom: -2px;
+    transition: all 0.2s;
+}
+
+.tab:hover {
+    color: var(--color-dark-charcoal);
+}
+
+.activeTab {
+    color: var(--color-primary);
+    border-bottom-color: var(--color-primary);
+}
+
+.tabContent {
+    line-height: 1.8;
+}
+
+.featureList {
+    list-style: none;
+    padding: 0;
+    margin: 1rem 0;
+}
+
+.featureList li {
+    padding: 0.5rem 0;
+    display: flex;
+    align-items: start;
+    gap: 0.75rem;
+}
+
+.purchaseBox {
+    position: sticky;
+    top: 100px;
+    background-color: var(--color-primary);
+    padding: 2rem;
+    border-radius: 8px;
+    color: var(--color-off-white);
+    height: fit-content;
+}
+
+.price {
+    font-size: 3rem;
+    font-weight: 900;
+    margin-bottom: 0.5rem;
+}
+
+.priceNote {
+    font-size: 0.875rem;
+    opacity: 0.9;
+    margin-bottom: 2rem;
+}
+
+.buyButton {
+    width: 100%;
+    background-color: var(--color-off-white);
+    color: var(--color-primary);
+    padding: 1rem;
+    border-radius: 4px;
+    font-weight: 700;
+    font-size: 1.1rem;
+    border: none;
+    cursor: pointer;
+    margin-bottom: 1rem;
+    transition: all 0.2s;
+}
+
+.buyButton:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.includes {
+    margin-top: 2rem;
+    padding-top: 2rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.includes h3 {
+    margin-bottom: 1rem;
+    color: var(--color-off-white);
+}
+
+.includesList {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.includesList li {
+    padding: 0.5rem 0;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    opacity: 0.95;
+}
+
+.stats {
+    margin-top: 2rem;
+    padding-top: 2rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+}
+
+.stat {
+    text-align: center;
+}
+
+.stat .number {
+    font-size: 1.75rem;
+    font-weight: 700;
+    display: block;
+}
+
+.stat .label {
+    font-size: 0.875rem;
+    opacity: 0.9;
+    display: block;
+    margin-top: 0.25rem;
+}
+
+@media (max-width: 968px) {
+    .mainContent {
+        grid-template-columns: 1fr;
+    }
+
+    .purchaseBox {
+        position: static;
+    }
+}

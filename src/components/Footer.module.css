@@ -1,0 +1,59 @@
+.footer {
+    background-color: var(--color-dark-charcoal);
+    color: var(--color-off-white);
+    padding: 4rem 0;
+    margin-top: auto;
+    /* Push to bottom if content is short */
+}
+
+.content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.brand {
+    max-width: 300px;
+}
+
+.brand h3 {
+    color: var(--color-off-white);
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+}
+
+.brand p {
+    opacity: 0.8;
+    line-height: 1.6;
+}
+
+.links {
+    display: flex;
+    gap: 4rem;
+}
+
+.column {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.column h4 {
+    color: var(--color-off-white);
+    margin-bottom: 0.5rem;
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+.column a {
+    color: var(--color-off-white);
+    opacity: 0.7;
+    transition: all 0.2s;
+}
+
+.column a:hover {
+    color: var(--color-secondary);
+    opacity: 1;
+}

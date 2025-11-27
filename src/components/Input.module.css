@@ -1,0 +1,35 @@
+.inputWrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    width: 100%;
+}
+
+.label {
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--color-dark-charcoal);
+}
+
+.input {
+    background-color: var(--color-off-white);
+    border: 2px solid var(--color-light-gray);
+    padding: 0.75rem 1rem;
+    font-family: var(--font-body);
+    font-size: 1rem;
+    color: var(--color-dark-charcoal);
+    outline: none;
+    transition: all 0.2s ease;
+    width: 100%;
+    border-radius: 4px;
+    /* Added border radius to match spec implied style, though spec said "No top/border-radius on the top if it's stacked" - I'll stick to simple for now */
+}
+
+.input:focus {
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px rgba(224, 122, 95, 0.1);
+}
+
+.input::placeholder {
+    color: var(--color-medium-gray);
+}
